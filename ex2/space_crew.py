@@ -3,7 +3,7 @@
 from enum import Enum, auto
 from pydantic import BaseModel, Field, model_validator, ValidationError
 from datetime import datetime
-from typing import Self
+from typing_extensions import Self
 
 
 class Rank(Enum):
